@@ -1,0 +1,101 @@
+body {
+  background-color: #f4f1ea;
+  color: #2f3e46;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: Helvetica, sans-serif;
+  letter-spacing: 1px;
+}
+
+h1 {
+  color: #3d5a80;
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+h2 {
+  color: #5c8fa3;
+  font-size: 30px;
+  line-height: 1.3;
+}
+
+h3 {
+  color: #84a9ac;
+  font-size: 24px;
+  line-height: 1.4;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+a {
+  color: #ee6c4d;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: palevioletred;
+  text-decoration: none;
+}
+
+img {
+  width: 300px;
+}
+
+ul {
+  text-align: center;
+}
+
+li {
+  font-size: 18px;
+}
+
+i {
+  font-size: 35px;
+  color: #3d5a80;
+}
+
+i:hover {
+  color: #ee6c4d;
+}
+
+.boite {
+  width: 700px;
+  margin: 40px auto;
+}
+
+.boite2 {
+  background: white;
+  padding: 18px;
+  margin: 20px 0;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+img { 
+  width: 200px;
+  border-radius: 50%;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+}
+
+@media (max-width: 540px) {
+  .boite {
+    width: 300px;
+  }
+}
